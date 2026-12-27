@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="ThullaBoard — browser scoreboard for Bhabhi Thulla and Chess">
+</p>
+
 <div align="center">
 
 # ThullaBoard

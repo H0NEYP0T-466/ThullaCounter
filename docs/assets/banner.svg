@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">ThullaBoard</title><desc id="desc">Playing cards, a chessboard and a game night leaderboard illustrate the browser-based score tracker for Bhabhi Thulla and Chess.</desc>
+<defs><linearGradient id="felt" x2="1" y2="1"><stop stop-color="#12382d"/><stop offset="1" stop-color="#0b211b"/></linearGradient><pattern id="board" width="48" height="48" patternUnits="userSpaceOnUse"><rect width="48" height="48" fill="#244b38"/><path d="M0 0h24v24H0zm24 24h24v24H24z" fill="#95b49a"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="298" rx="24" fill="url(#felt)" stroke="#426858"/>
+<path d="M0 260 C330 120 453 320 729 184S1111 70 1200 160V276Q1200 300 1176 300H24Q0 300 0 276Z" fill="#1a4b37" opacity=".45"/>
+<g font-family="system-ui,Arial,sans-serif">
+<text x="54" y="64" fill="#e8c480" font-size="17" font-weight="700" letter-spacing="4">GAME NIGHT SCOREBOARD</text>
+<text x="51" y="150" fill="#fff7e3" font-size="76" font-weight="760" letter-spacing="-3">Thulla<tspan fill="#f8c56f">Board</tspan></text>
+<text x="56" y="196" fill="#c8e0ce" font-size="26">Score the games. Settle the rivalry.</text>
+<text x="57" y="238" fill="#86c7a2" font-size="19" font-weight="650">BHABHI THULLA  +  CHESS</text>
+<g transform="translate(737 81) rotate(-15 51 76)">
+<rect x="4" y="6" width="102" height="155" rx="10" fill="#081610" opacity=".45"/><rect width="102" height="155" rx="10" fill="#fff7e5"/>
+<text x="13" y="29" font-size="23" fill="#173c2c" font-weight="700">A</text><path d="M51 41c-13 19-31 26-31 44 0 21 24 24 31 9-2 13-5 20-11 25h22c-6-5-9-12-11-25 7 15 31 12 31-9 0-18-18-25-31-44z" fill="#174132"/>
+</g>
+<g transform="translate(816 104) rotate(12 42 67)">
+<rect x="4" y="6" width="86" height="130" rx="10" fill="#081610" opacity=".45"/><rect width="86" height="130" rx="10" fill="#fbe8b9"/>
+<text x="11" y="26" font-size="22" font-weight="700" fill="#974a31">K</text><path d="M43 48c-18-22-38-3-30 12 5 10 20 23 30 35 10-12 25-25 30-35 8-15-12-34-30-12z" fill="#b04b38"/>
+</g>
+<rect x="894" y="45" width="248" height="211" rx="15" fill="#101c17" stroke="#54735b" stroke-width="2"/>
+<text x="918" y="78" font-size="17" font-weight="700" fill="#f8d690">LEADERBOARD</text>
+<g fill="#2b4d38"><rect x="915" y="96" width="203" height="35" rx="7"/><rect x="915" y="141" width="203" height="35" rx="7"/><rect x="915" y="186" width="203" height="35" rx="7"/></g>
+<g font-size="16" font-weight="600" fill="#e3f1dc"><text x="927" y="119">1  Player A</text><text x="927" y="164">2  Player B</text><text x="927" y="209">3  Player C</text></g>
+<g font-weight="750" font-size="20" fill="#f8c56f" text-anchor="end"><text x="1100" y="120">3</text><text x="1100" y="165">2</text><text x="1100" y="210">1</text></g>
+<rect x="685" y="208" width="150" height="72" rx="6" fill="url(#board)" stroke="#d4e8c7" stroke-opacity=".5"/><path d="M720 260h75l-7-12-17-5v-21l10-11-7-12h-25l-7 12 11 11v21l-18 5z" fill="#f5e9be" stroke="#193426" stroke-width="2"/>
+</g></svg>
